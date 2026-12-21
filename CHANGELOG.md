@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.3.2]
+
+### Fixed
+- **AGP 9+ Built-in Kotlin Compatibility**: Avoid explicitly applying the `kotlin-android` Gradle plugin when the `kotlin` extension is already registered by the Android Gradle Plugin (AGP 9+), preventing build configuration failures (`"Cannot add extension with name 'kotlin'"`).
+- **Activity Resolution for React Native 0.80+**: Updated `MakePaymentModule` to retrieve the current Android Activity via `reactApplicationContext.currentActivity`, fixing an issue where `currentActivity` was unavailable or null on React Native 0.80 and above.
+
+---
+
 ## [0.3.1]
 
 ### Fixed
